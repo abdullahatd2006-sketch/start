@@ -1,0 +1,62 @@
+/* Remove outer white space */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Full screen body */
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Header */
+.header {
+    background-color: #c98f8f;
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    color: white;
+    margin-bottom: 10px;   /* space below header */
+}
+
+/* Footer */
+.footer {
+    background-color: #c98f8f;
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    color: white;
+    margin-top: 10px;      /* space above footer */
+}
+
+/* Middle content */
+.content {
+    display: flex;
+    width: 100%;
+    height: calc(100vh - 140px);
+    gap: 10px;             /* space between sidebars & main */
+}
+
+/* Sidebar */
+.sidebar {
+    width: 20%;
+    background-color: #9dc3cd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: white;
+}
+
+/* Main content */
+.main {
+    width: 60%;
+    background-color: #b999c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: white;
+}
